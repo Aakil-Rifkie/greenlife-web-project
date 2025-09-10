@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div class="register-container">
+        <form id = "register-form" action="register.php" method="post" onsubmit="return validateForm()">
+            <h1 id="register-heading">Register</h1>
+            
+            <div class="input-validation">
+                <input type="text" id = "email" name = "email" placeholder="Enter email">
+                <div class="error"></div>
+            </div>
+
+            <div class="input-validation">
+                <input type="text" id = "username" name = "username" placeholder="Enter username"> 
+                <div class="error"></div>
+            </div>
+
+
+            <div class="input-validation">
+                <input type="password" id = "password" name = "password" placeholder="Enter password">
+                <div class="error"></div>
+            </div>
+
+
+            <div class="input-validation">
+                <input type="date" id="birthday" name="birthday" placeholder="Enter your date of birth">
+                <div class="error"></div>  
+            </div>
+        
+            
+            <button id="register-button" type="submit">Register</button>
+             <p id="register-text">Have an account?<a href = "../login.html">Login</a></p>
+        </form>
+    </div>
+
+    <script src="../script.js"></script>
+</body>
+</html>
